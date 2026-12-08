@@ -207,7 +207,7 @@ footer{margin-top:6rem;border-top:1px solid var(--line);background:rgba(5,3,10,.
 .spec::before{content:'';position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(255,120,40,.32),rgba(154,92,255,.18) 55%,transparent 72%);filter:blur(14px)}
 .spec .ring{position:absolute;inset:2%;border:1px dashed var(--line);border-radius:50%;animation:spin 60s linear infinite}.spec .ring.b{inset:12%;animation-duration:90s;animation-direction:reverse;border-color:rgba(154,92,255,.3)}
 @keyframes spin{to{transform:rotate(360deg)}}
-.spec .rig{position:absolute;inset:0;transition:transform .25s ease-out;transform-style:preserve-3d}
+.spec .rig{display:block;position:absolute;inset:0;transition:transform .25s ease-out;transform-style:preserve-3d}
 .spec .cube{position:absolute;inset:6% 8% 6% 8%;width:84%;height:88%;object-fit:contain;animation:bob 7s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(255,110,40,.35))}
 @keyframes bob{50%{transform:translateY(-12px) rotate(1.5deg)}}
 .co{position:absolute;pointer-events:none}.co i{display:block;width:10px;height:10px;margin:-5px;border-radius:50%;background:var(--astro);box-shadow:0 0 12px var(--astro)}
