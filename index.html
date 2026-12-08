@@ -12,7 +12,7 @@
 <canvas id="bg"></canvas><canvas id="sky"></canvas>
 <nav>
   <a class="logo" href="#top">KS<b>//</b>ENG</a>
-  <ul><li><a href="#deck">Deck</a></li><li><a href="#about">Crew</a></li><li><a href="#projects">Missions</a></li><li><a href="#skills">Systems</a></li><li><a href="#plan">Flight plan</a></li><li><a href="#adventures">Adventures</a></li><li><a href="#contact">Comms</a></li></ul>
+  <ul><li><a href="#projects">Missions</a></li><li><a href="#deck">Deck</a></li><li><a href="#about">Crew</a></li><li><a href="#skills">Systems</a></li><li><a href="#plan">Flight plan</a></li><li><a href="#adventures">Adventures</a></li><li><a href="#contact">Comms</a></li></ul>
   <span class="met" id="met">MET 00:00:00</span>
 </nav>
 
@@ -41,8 +41,14 @@
 </div>
 
 <div class="wrap">
+<section id="projects">
+  <div class="sh fi"><span class="m">01</span><h2>Mission log</h2></div>
+  <div class="grid" id="grid"></div>
+  <p class="m" id="err" style="display:none;margin-top:1rem;color:var(--astro)">Couldn't load projects/index.json. Open via a server (python3 -m http.server) or GitHub Pages.</p>
+</section>
+
 <section id="deck">
-  <div class="sh fi"><span class="m">01</span><h2>Flight deck</h2></div>
+  <div class="sh fi"><span class="m">02</span><h2>Flight deck</h2></div>
   <div class="about fi" style="grid-template-columns:.8fr 1.2fr;align-items:center">
     <div>
       <p>A small but honest orbital sim: Earth to Mars on a real <em>Hohmann transfer</em>. Two burns, real Δv, real planetary phasing.</p>
@@ -73,7 +79,7 @@
 </section>
 
 <section id="about">
-  <div class="sh fi"><span class="m">02</span><h2>Crew manifest</h2></div>
+  <div class="sh fi"><span class="m">03</span><h2>Crew manifest</h2></div>
   <div class="about fi">
     <div>
       <p>I'm a <em>multi-disciplinary engineer</em> who can't stay in one lane. Mechanical design, structures, electronics and aerospace keep pulling me back in, and the most interesting problems sit where they collide.</p>
@@ -146,12 +152,6 @@
     <a class="more" href="#adventures" id="see-adv">See the adventures →</a>
   </div>
 
-</section>
-
-<section id="projects">
-  <div class="sh fi"><span class="m">03</span><h2>Mission log</h2></div>
-  <div class="grid" id="grid"></div>
-  <p class="m" id="err" style="display:none;margin-top:1rem;color:var(--astro)">Couldn't load projects/index.json. Open via a server (python3 -m http.server) or GitHub Pages.</p>
 </section>
 
 <section id="skills">
